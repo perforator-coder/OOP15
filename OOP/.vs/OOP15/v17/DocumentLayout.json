@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\oop15\\oop15\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|solutionrelative:oop15\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\oop15\\oop15\\bankac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|solutionrelative:oop15\\bankac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\oop15\\oop15\\phone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|solutionrelative:oop15\\phone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\oop15\\oop15\\war.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|solutionrelative:oop15\\war.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\oop15\\oop15\\turn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|solutionrelative:oop15\\turn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\oop15\\robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|solutionrelative:oop15\\robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\oop15\\oop15\\lamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|solutionrelative:oop15\\lamp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\oop15\\oop15\\went.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|solutionrelative:oop15\\went.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\oop15\\oop15\\notebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|solutionrelative:oop15\\notebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|c:\\users\\\u0430\u0440\u0431\u0443\u0437\\source\\repos\\oop15\\oop15\\mag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A46AD8F-C91F-4EFF-8800-187D47A3F2B7}|OOP15\\OOP15.csproj|solutionrelative:oop15\\mag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankAC.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\BankAC.cs",
+              "RelativeDocumentMoniker": "OOP15\\BankAC.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\BankAC.cs",
+              "RelativeToolTip": "OOP15\\BankAC.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAiwEEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:12:30.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Mag.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Mag.cs",
+              "RelativeDocumentMoniker": "OOP15\\Mag.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Mag.cs",
+              "RelativeToolTip": "OOP15\\Mag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:05:46.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "War.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\War.cs",
+              "RelativeDocumentMoniker": "OOP15\\War.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\War.cs",
+              "RelativeToolTip": "OOP15\\War.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:04:41.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Notebook.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Notebook.cs",
+              "RelativeDocumentMoniker": "OOP15\\Notebook.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Notebook.cs",
+              "RelativeToolTip": "OOP15\\Notebook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:56:58.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Phone.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Phone.cs",
+              "RelativeDocumentMoniker": "OOP15\\Phone.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Phone.cs",
+              "RelativeToolTip": "OOP15\\Phone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:50:34.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "went.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\went.cs",
+              "RelativeDocumentMoniker": "OOP15\\went.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\went.cs",
+              "RelativeToolTip": "OOP15\\went.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:43:10.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Turn.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Turn.cs",
+              "RelativeDocumentMoniker": "OOP15\\Turn.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Turn.cs",
+              "RelativeToolTip": "OOP15\\Turn.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:29:22.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Lamp.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Lamp.cs",
+              "RelativeDocumentMoniker": "OOP15\\Lamp.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Lamp.cs",
+              "RelativeToolTip": "OOP15\\Lamp.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwDIAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:26:51.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Program.cs",
+              "RelativeDocumentMoniker": "OOP15\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Program.cs",
+              "RelativeToolTip": "OOP15\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwDgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:32:52.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Robot.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Robot.cs",
+              "RelativeDocumentMoniker": "OOP15\\Robot.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0431\u0443\u0437\\source\\repos\\OOP15\\OOP15\\Robot.cs",
+              "RelativeToolTip": "OOP15\\Robot.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T14:33:41.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
